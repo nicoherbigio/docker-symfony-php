@@ -6,7 +6,7 @@
 
  * [`8.5-apache`, `8.5-apache-trixie`, `8.5.11-apache`, `8.5.11-apache-trixie`](https://github.com/nicoherbigio/docker-symfony-php/blob/main/8.5/debian/apache/default/Dockerfile)
  * [`8.4-apache`, `8.4-apache-trixie`, `8.4.26-apache`, `8.4.26-apache-trixie`](https://github.com/nicoherbigio/docker-symfony-php/blob/main/8.4/debian/apache/default/Dockerfile)
- * [`8.3-apache`, `8.3-apache-trixie`, `8.3.35-apache`, `8.3.35-apache-trixie`](https://github.com/nicoherbigio/docker-symfony-php/blob/main/8.3/debian/apache/default/Dockerfile)
+ * [`8.3-apache`, `8.3-apache-trixie`, `8.3.36-apache`, `8.3.36-apache-trixie`](https://github.com/nicoherbigio/docker-symfony-php/blob/main/8.3/debian/apache/default/Dockerfile)
  * [`8.2-apache`, `8.2-apache-trixie`, `8.2.35-apache`, `8.2.35-apache-trixie`](https://github.com/nicoherbigio/docker-symfony-php/blob/main/8.2/debian/apache/default/Dockerfile)
 
 ## How to get this image
