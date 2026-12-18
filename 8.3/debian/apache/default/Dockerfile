@@ -1,4 +1,4 @@
-FROM php:8.3.37-apache-trixie
+FROM php:8.3.38-apache-trixie
 
 LABEL maintainer="Nico Herbig <nico@nicoherbig.io>"
 
