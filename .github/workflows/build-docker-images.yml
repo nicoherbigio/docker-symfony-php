@@ -49,8 +49,8 @@ jobs:
             docker-tags: |
               nicoherbigde/symfony-php:8.5-apache
               nicoherbigde/symfony-php:8.5-apache-trixie
-              nicoherbigde/symfony-php:8.5.13-apache
-              nicoherbigde/symfony-php:8.5.13-apache-trixie
+              nicoherbigde/symfony-php:8.5.14-apache
+              nicoherbigde/symfony-php:8.5.14-apache-trixie
 
     steps:
       - name: Checkout Git Repository
